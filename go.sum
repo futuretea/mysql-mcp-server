@@ -88,5 +88,5 @@ gopkg.in/check.v1 v1.0.0-20201130134442-10cb98267c6c h1:Hei/4ADfdWqJk1ZMxUNpqntN
 gopkg.in/check.v1 v1.0.0-20201130134442-10cb98267c6c/go.mod h1:JHkPIbrfpd72SG/EVd6muEfDQjcINNoR0C8j2r3qZ4Q=
 gopkg.in/yaml.v3 v3.0.1 h1:fxVm/GzAzEWqLHuvctI91KS9hhNmmWOoWu0XTYJS7CA=
 gopkg.in/yaml.v3 v3.0.1/go.mod h1:K4uyk7z7BCEPqu6E+C64Yfv1cQ7kz7rIZviUmN+EgEM=
-vitess.io/vitess v0.22.4 h1:XMTCKsHbSB8P31ldR4tL2cZl5FPLt36o1xN8xId/SMI=
-vitess.io/vitess v0.22.4/go.mod h1:LZJLJOHYNxqyQ5tUF7jY/T/rUBNc15cjOgo3u0BAc0w=
+vitess.io/vitess v0.23.4 h1:naXHWaa5/hfV0b0ugvfK/LUwW8SgbfKPQcEcqHtKP5E=
+vitess.io/vitess v0.23.4/go.mod h1:9k8UoYHIveTxPsnlxx9KrsxR/Z0Xz7D9Y0EYsVN+52s=

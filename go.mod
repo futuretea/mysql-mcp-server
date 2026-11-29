@@ -8,7 +8,7 @@ require (
 	github.com/rs/zerolog v1.35.1
 	github.com/spf13/cobra v1.10.2
 	github.com/spf13/viper v1.21.0
-	vitess.io/vitess v0.22.4
+	vitess.io/vitess v0.23.4
 )
 
 require (
