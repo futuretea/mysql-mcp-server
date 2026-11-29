@@ -56,6 +56,8 @@ jobs:
           cache: true
       - name: Run tests
         run: make test
+      - name: Build with Go 1.26
+        run: GOTOOLCHAIN=go1.26.7 make build
 
   mysql-integration:
     name: MySQL integration
@@ -96,8 +98,8 @@ jobs:
         run: go mod verify
       - name: Smoke CLI
         run: |
-          ./bin/${BINARY_NAME} version
-          ./bin/${BINARY_NAME} tools list
+          "./bin/${BINARY_NAME}" version
+          "./bin/${BINARY_NAME}" tools list
 
   docker:
     name: Docker Build
